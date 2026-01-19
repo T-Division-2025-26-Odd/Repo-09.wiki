@@ -85,6 +85,8 @@
 
 # 6.5 Bill of materials(BOM)
 
+<img width="871" height="587" alt="image" src="https://github.com/user-attachments/assets/47642a22-ed75-4f8c-91ea-d1f49a0bdee0" />
+
 
 
 
